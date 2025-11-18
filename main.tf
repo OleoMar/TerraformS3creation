@@ -1,4 +1,4 @@
-# Настройка провайдера AWS
+# Настройка провайдера путь       /home/milena/terraform
 terraform {
   required_providers {
     aws = {
