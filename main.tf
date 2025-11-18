@@ -9,12 +9,12 @@ terraform {
 }
 
 provider "aws" {
-  region = "eu-central-1"  # Укажите ваш регион
+  region = "eu-central-1"  #  регион
 }
 
 # Создание S3 бакета
 resource "aws_s3_bucket" "my_bucket" {
-  bucket = "my-terraform-bucket-12345"  # Уникальное имя бакета
+  bucket = "my-terraform-bucket-12345"  # уикальное имя бакета
 
   tags = {
     Name        = "My Terraform Bucket"
@@ -22,7 +22,7 @@ resource "aws_s3_bucket" "my_bucket" {
   }
 }
 
-# Блокировка публичного доступа (рекомендуется)
+# Блокировка публичного доступа 
 resource "aws_s3_bucket_public_access_block" "my_bucket_pab" {
   bucket = aws_s3_bucket.my_bucket.id
 
